@@ -1,13 +1,13 @@
 {
-  "versionCode": 2026110702,
-  "versionName": "0.435.2",
+  "versionCode": 2026111602,
+  "versionName": "0.439.0",
   "file": "rebuilt.apk.enc",
   "parts": [
     "rebuilt.apk.enc.001",
     "rebuilt.apk.enc.002",
     "rebuilt.apk.enc.003"
   ],
-  "sha256": "31e0ce75f2106b3e4cdade61b1f81cd84220d1b2d863428edc974184777b19c6",
-  "publishedAt": "2026-11-15T22:25:54Z",
+  "sha256": "f6e496024c83aa6ff0e6a512c9cfc40c7b7472befca924f4cbd83bd72e11d90d",
+  "publishedAt": "2026-11-28T00:13:00Z",
   "alg": "RSA-OAEP-SHA256+AES-256-GCM"
 }
