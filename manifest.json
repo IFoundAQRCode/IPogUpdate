@@ -7,7 +7,8 @@
     "rebuilt.apk.enc.002",
     "rebuilt.apk.enc.003"
   ],
-  "sha256": "8b72f3253e38f06f322ab24f865252c5a9f086001b752862939723f439fe0338",
-  "publishedAt": "2026-12-23T16:17:44Z",
-  "alg": "RSA-OAEP-SHA256+AES-256-GCM"
+  "sha256": "a1abbdd861259d7a0b3cc0ce948e265558f8d6d88e1ff851135c10b92e83d2db",
+  "publishedAt": "2026-12-30T04:58:43Z",
+  "alg": "RSA-OAEP-SHA256+AES-256-GCM",
+  "ipogoVersion": "28.9"
 }
